@@ -44,7 +44,7 @@ describe("StringCalculator", () => {
   it("ignores numbers greater than 1000", () => {
     const calculator = new StringCalculator();
     expect(calculator.add("2,1001")).toBe(2);
-    expect(calculator.add("1000,1")).toBe(1001); // ✅ 1000 is still valid
+    expect(calculator.add("1000,1")).toBe(1001); 
   });
   it("supports delimiters of any length", () => {
     const calculator = new StringCalculator();
